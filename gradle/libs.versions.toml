@@ -16,7 +16,7 @@ testcontainers = "2.0.5"
 [libraries]
 flyway-database-postgresql = { module = "org.flywaydb:flyway-database-postgresql", version.ref = "flyway" }
 hikaricp = "com.zaxxer:HikariCP:7.1.0"
-cloud-sql-postgres-socket-factory = "com.google.cloud.sql:postgres-socket-factory:1.31.0"
+cloud-sql-postgres-socket-factory = "com.google.cloud.sql:postgres-socket-factory:1.31.1"
 kotliquery = "com.github.seratch:kotliquery:1.9.1"
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization-json" }
 ktor-serialization-jackson3 = { module = "io.ktor:ktor-serialization-jackson3", version.ref = "ktor" }
@@ -46,7 +46,7 @@ tbd-libs-access-token-provider-texas = {module = "com.github.navikt.tbd-libs:acc
 tbd-libs-person-pseudo-id = {module = "com.github.navikt.tbd-libs:person-pseudo-id", version.ref = "tbd-libs"}
 tbd-libs-populasjonstilgangskontroll-provider-api = {module = "com.github.navikt.tbd-libs:populasjonstilgangskontroll-provider-api", version.ref = "tbd-libs"}
 tbd-libs-populasjonstilgangskontroll-provider-tilgangsmaskinen = {module = "com.github.navikt.tbd-libs:populasjonstilgangskontroll-provider-tilgangsmaskinen", version.ref = "tbd-libs"}
-postgresql = "org.postgresql:postgresql:42.7.14"
+postgresql = "org.postgresql:postgresql:42.7.15"
 rapids-and-rivers = {module = "com.github.navikt:rapids-and-rivers", version.ref = "rapidsAndRivers"}
 rapids-and-rivers-test = {module = "com.github.navikt.rapids-and-rivers:rapids-and-rivers-test", version.ref = "rapidsAndRivers"}
 testcontainers-postgres = { module = "org.testcontainers:testcontainers-postgresql", version.ref = "testcontainers" }
